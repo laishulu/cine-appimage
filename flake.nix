@@ -22,14 +22,14 @@
       # 2. Native Cine application package definition
       cinePkg = pkgs.python3Packages.buildPythonApplication (finalAttrs: {
         pname = "cine";
-        version = "1.9.1";
+        version = "1.9.3";
         pyproject = false;
 
         src = pkgs.fetchFromGitHub {
           owner = "diegopvlk";
           repo = "Cine";
           tag = "v${finalAttrs.version}";
-          hash = "sha256-ZkZ37CCNig+nAuB+uQhp3dtoc7OAWPx3njBnG8vgpGg=";
+          hash = "sha256-fzazeCQAK3LwhZwGlY3CwXMh6iSOyxdJ9Qsd1jh9x1g=";
           fetchSubmodules = true;
         };
 
